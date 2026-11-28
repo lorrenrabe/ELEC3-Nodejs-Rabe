@@ -1,32 +1,55 @@
-﻿ELEC 3 - NODE.JS INDIVIDUAL ASSIGNMENT
-Student: Lorren D. Rabe
-Section: IV-BSIT A
+# ELEC 3 - Node.js Individual Assignment
 
-N1 - PROJECT SETUP AND PACKAGE MANAGEMENT
-Initialized the Node.js project using npm, installed dependencies, configured the start script, and tested the application.
-Run: cd set1/n1-setup
-Run: npm install
-Run: npm start
-Screenshot: set1/n1-setup/screenshots/n1_start.png
+**Student:** Lorren D. Rabe  
+**Section:** IV-BSIT A  
+**Course:** ELEC 3 - Node.js Programming
 
-N2 - MODULAR CALCULATOR
-Implemented addition, subtraction, multiplication, division, and average, including error handling.
-Run: cd set1/n2-calculator
-Run: node index.js add 50 30
-Screenshot: set1/n2-calculator/screenshots/n2_add.png
+## Set 1 Activities
 
-N3 - FILE MANAGER
-Implemented file creation, reading, updating, deleting, and listing, including error handling for missing files.
-Run: cd set1/n3-file-manager
-Run: node index.js
-Screenshot: set1/n3-file-manager/screenshots/n3_list.png
+| Activity | Description | Folder |
+|---|---|---|
+| N1 | Project Setup and Package Management | [N1 Folder](set1/n1-setup/) |
+| N2 | Modular Calculator | [N2 Folder](set1/n2-calculator/) |
+| N3 | File Manager with fs and path | [N3 Folder](set1/n3-file-manager/) |
 
-TECHNOLOGIES USED
-Node.js
-npm
-JavaScript
-Git and GitHub
+## How to Run
 
-GIT INFORMATION
-Branch: set-1
-node_modules is excluded through .gitignore.
+### N1
+```bash
+cd set1/n1-setup
+npm install
+npm start
+```
+
+### N2
+```bash
+cd set1/n2-calculator
+node index.js add 50 30
+```
+
+### N3
+```bash
+cd set1/n3-file-manager
+node index.js list
+```
+
+## Technologies Used
+- Node.js
+- npm
+- JavaScript
+- Git and GitHub
+
+## Git Information
+- Working branch: set-1
+- node_modules/ is excluded through .gitignore.
+
+## Screenshots
+
+### N1 - Project Setup and Package Management
+![N1 Package](set1/n1-setup/screenshots/n1_package.png)
+
+### N2 - Modular Calculator
+![N2 Addition](set1/n2-calculator/screenshots/n2_add.png)
+
+### N3 - File Manager
+![N3 File Manager](set1/n3-file-manager/screenshots/n3_list.png)
