@@ -1,0 +1,5 @@
+﻿Full Name: Lorren Rabe
+Section: IV-BSIT-A
+Activity: N6 - Middleware
+
+Middleware is a function that runs between receiving a client request and sending a response from the server. It can process requests, perform specific tasks, and pass control to the next middleware or request handler. In this activity, the Logger Middleware records the HTTP method, request URL, and date and time of every incoming request. It runs before the API request handler processes the request. After logging the request, it calls next() to pass control to the Content-Type Middleware. The Content-Type Middleware sets the response header to application/json before passing control to the request handler. These middleware functions help organize the request-response process and avoid repeating the same code in every API endpoint.
